@@ -1,0 +1,22 @@
+{
+  "name": "amngk",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "prisma generate && next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "14.2.3",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "@prisma/client": "^5.0.0",
+    "prisma": "^5.0.0",
+    "next-auth": "^4.24.0",
+    "bcrypt": "^5.1.0",
+    "framer-motion": "^11.0.0",
+    "next-themes": "^0.2.1",
+    "resend": "^3.0.0"
+  }
+}
